@@ -4,9 +4,9 @@
 
 ![QakeAPI Logo](docs/images/qakeapi-logo.png)
 
-**Revolutionary Hybrid Async/Sync Web Framework for Python**
+**Async Python web framework with a stdlib core**
 
-> ⚡ The first framework with seamless sync/async support and reactive architecture
+> Sync and async handlers in one app, OpenAPI, and middleware. Experimental.
 
 [![PyPI version](https://badge.fury.io/py/qakeapi.svg)](https://pypi.org/project/qakeapi/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
@@ -21,7 +21,7 @@
 
 ## Why QakeAPI?
 
-QakeAPI is the **only** Python web framework with true hybrid sync/async and **zero dependencies** in core. Write regular functions — the framework automatically converts them to async. Perfect for Flask migration and projects where minimal external dependencies matter.
+QakeAPI keeps the core on the Python standard library and accepts both sync and async handlers. It is an experiment in a small framework, not a replacement for FastAPI or Flask.
 
 ---
 
@@ -43,7 +43,7 @@ QakeAPI is the **only** Python web framework with true hybrid sync/async and **z
 
 ## ✨ What Makes QakeAPI Unique?
 
-**QakeAPI** is a completely new approach to web frameworks:
+**QakeAPI** focuses on a few framework mechanisms:
 
 1. 🔄 **Hybrid Sync/Async** — write sync and async code simultaneously
 2. ⚡ **Reactive Routing** — reactive routing and events
@@ -54,7 +54,7 @@ QakeAPI is the **only** Python web framework with true hybrid sync/async and **z
 ### Key Features:
 
 - ✅ **Zero Dependencies** — only Python standard library
-- ✅ **Production-Ready** — ready for real-world projects
+- ✅ **Small core** — no third-party packages required to import the framework
 - ✅ **Performance** — automatic parallelism, optimized routing (Trie-based)
 - ✅ **Simplicity** — intuitive syntax
 - ✅ **Flexibility** — simultaneous sync and async support
@@ -450,14 +450,13 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 🙏 Acknowledgments
 
-QakeAPI is built from scratch using only Python standard library,
-demonstrating a new approach to web frameworks.
+QakeAPI is built on the Python standard library.
 
 ---
 
 <div align="center">
 
-**QakeAPI** - Build modern APIs with revolutionary approach! 🚀
+**QakeAPI** — a small async Python web framework.
 
 Made with ❤️ by the QakeAPI team
 

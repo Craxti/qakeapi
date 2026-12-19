@@ -1,8 +1,8 @@
 # QakeAPI
 
-**Revolutionary Hybrid Async/Sync Web Framework for Python**
+**Async Python web framework with a stdlib core**
 
-QakeAPI is the only Python web framework with true hybrid sync/async and **zero dependencies** in core. Write regular functions — the framework automatically converts them to async.
+QakeAPI accepts sync and async handlers and keeps the core on the Python standard library. It is an experiment, not a replacement for FastAPI or Flask.
 
 ## Quick Start
 
